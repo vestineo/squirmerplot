@@ -1,0 +1,9 @@
+dt 0.01
+dt2 1
+steps 200000
+T 1
+a 1
+thermo 1000
+rho1 10
+rho2 10
+traj 1000
